@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5, user-scalable=yes">
+    <title>Giới thiệu | Aurora Nails</title>
+    <meta name="description" content="Giới thiệu Aurora Nails - salon nail cao cấp phong cách hiện đại.">
+    <meta name="theme-color" content="#0b0b0e">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="apple-touch-icon" href="icon-192.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <style>
+    :root{--bg:#ffffff;--bg-elev:#fbfbfc;--text:#171717;--muted:#5b5b67;--gold:#111111;--gold-2:#000;--shadow:0 10px 24px rgba(0,0,0,.08);--radius:14px;--radius-sm:10px;--container:1120px}
+    *{box-sizing:border-box}html,body{height:100%}
+    body{margin:0;background:#ffffff url('anhnen.jpg') center/cover no-repeat;background-attachment:fixed;color:var(--text);font-family:Montserrat,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;line-height:1.6;position:relative;display:flex;flex-direction:column;min-height:100vh}
+    @media(max-width:680px){body{background-attachment:scroll}}
+    body::before{content:"";position:fixed;inset:0;background:#ffffff;opacity:1;pointer-events:none;z-index:0}
+    .site-header{position:fixed;top:0;left:0;right:0;z-index:1000;background:rgba(255,255,255,.85);backdrop-filter:blur(8px);border-bottom:1px solid #e8e8ef}
+    body{padding-top:64px}
+    .container{width:min(var(--container),92%);margin:0 auto}
+    .header-inner{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+    .brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:var(--text)}
+    .brand-logo{height:38px;width:auto;object-fit:contain;border-radius:8px;border:1px solid #e3e3ea;background:#fff}
+    .brand-name{font-family:"Playfair Display",serif;font-weight:700;font-size:20px;letter-spacing:.3px}
+    .nav-toggle{display:none;background:transparent;color:var(--text);border:1px solid #e3e3ea;padding:8px 12px;border-radius:8px;cursor:pointer;min-width:44px;min-height:44px}
+    .nav-menu{list-style:none;margin:0;padding:0;display:flex;gap:22px;align-items:center}
+    .nav-menu a{color:var(--text);text-decoration:none;font-weight:600;opacity:.9;position:relative;padding-bottom:10px}
+    .nav-menu a.active::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:3px;background:#111;border-radius:2px}
+    .nav-menu a:hover{color:#111}
+    .section{padding:64px 0;position:relative;z-index:1}
+    .main{flex:1}
+    .section-title{font-family:"Playfair Display",serif;font-size:32px;margin:0 0 24px;letter-spacing:.3px}
+    /* Framed image */
+    .about-block{display:grid;grid-template-columns:420px 1fr;gap:24px;align-items:start;margin-top:24px}
+    /* Alternate left-right layout */
+    .about-block:nth-of-type(even){grid-template-columns:1fr 420px}
+    .about-block:nth-of-type(even) .photo-frame{order:2}
+    .photo-frame{background:#111;border-radius:8px;padding:12px;box-shadow:0 6px 20px rgba(0,0,0,.18), inset 0 0 0 1px rgba(255,255,255,.06)}
+    .photo-frame::before{content:"";display:block;background:linear-gradient(180deg,#1d1f22,#0c0d0e);position:absolute}
+    .photo-frame-inner{background:#fff;border-radius:6px;padding:8px;border:1px solid #2a2c30}
+    .photo{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:4px}
+    @media (max-width: 900px){.about-block{grid-template-columns:1fr}}
+    .site-footer{margin-top:56px;border-top:1px solid #e8e8ef;background:transparent;color:var(--text);position:relative;z-index:1}
+    .footer-inner{display:flex;align-items:flex-start;justify-content:space-between;gap:24px;padding:24px 0}
+    .brand--footer .brand-logo{width:34px;height:34px}
+    .footer-grid{display:grid;grid-template-columns:repeat(2,minmax(200px,1fr));gap:12px}
+    .footer-bottom{text-align:center;color:#333;border-top:1px solid #e8e8ef;padding:16px 0;font-size:14px;font-weight:600;background:transparent;position:relative;z-index:1}
+    /* Footer info block */
+    .footer-info{border-top:1px solid #e8e8ef;border-bottom:1px solid #e8e8ef;background:transparent;position:relative;z-index:1}
+    .footer-cols{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:32px;align-items:start;padding:24px 0}
+    .footer-brand{display:flex;align-items:center;gap:12px}
+    .footer-logo{width:44px;height:44px;border-radius:8px;border:1px solid #e3e3ea;object-fit:cover;background:#fff}
+    .footer-title{font-family:"Playfair Display",serif;font-weight:700;margin:0}
+    .muted{color:var(--muted)}
+    @media(max-width:680px){
+      body{padding-top:56px}
+      .site-header{padding:6px 0}
+      .brand-logo{height:32px}
+      .brand-name{font-size:16px}
+      .nav-toggle{display:inline-block}
+      .nav-menu{position:fixed;right:4%;top:56px;background:rgba(255,255,255,.99);border:1px solid #e8e8ef;border-radius:12px;padding:12px;display:none;flex-direction:column;gap:6px;width:min(280px,92vw);box-shadow:0 8px 24px rgba(0,0,0,.15)}
+      .nav-menu.open{display:flex}
+      .nav-menu a{padding:12px 16px;min-height:44px;display:flex;align-items:center}
+      .section{padding:40px 0}
+      .section-title{font-size:clamp(24px,5vw,32px)}
+      .about-block{grid-template-columns:1fr!important;gap:16px}
+      .about-block .photo-frame{order:-1}
+      .footer-cols{grid-template-columns:1fr 1fr;gap:20px}
+    }
+    @media(max-width:480px){.footer-cols{grid-template-columns:1fr}}
+    </style>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html#hero" class="brand" aria-label="Aurora Nails">
+                <img class="brand-logo" src="logo.jpg" alt="Aurora Nails">
+                <span class="brand-name">Aurora Nails</span>
+            </a>
+            <nav class="nav" aria-label="Main">
+                <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu">☰</button>
+                <ul id="nav-menu" class="nav-menu">
+                    <li><a href="index.html#hero">Trang chủ</a></li>
+                    <li><a href="about.html">Giới thiệu về chúng tôi</a></li>
+                    <li><a href="services.html">Dịch vụ</a></li>
+                    <li><a href="gallery.html">Phòng trưng bày</a></li>
+                    <li><a href="index.html#blog">Blog</a></li>
+                    <li><a href="index.html#lien-he">Liên hệ với chúng tôi</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+    <section class="section">
+        <div class="container">
+            <h1 class="section-title">Giới thiệu về chúng tôi</h1>
+            <div class="about-block">
+              <div class="photo-frame"><div class="photo-frame-inner"><img class="photo" src="w27.png" alt="Giới thiệu"></div></div>
+              <div>
+            <p style="color:var(--muted);max-width:860px">
+                Develop Web SongLang là một công ty công nghệ trẻ, sáng tạo và đầy nhiệt huyết, được thành lập với sứ mệnh “biến mọi ý tưởng thành hiện thực kỹ thuật số”.
+                Từ một nhóm nhỏ gồm ba lập trình viên đam mê ngồi code xuyên đêm trong một quán cà phê nhỏ ở quận 7, SongLang đã phát triển thành một trong những đơn vị tiên phong trong lĩnh vực thiết kế và phát triển website tại Việt Nam.
+            </p>
+              </div>
+            </div>
+
+            <div class="about-block">
+              <div class="photo-frame"><div class="photo-frame-inner"><img class="photo" src="w26.jpg" alt="Tầm nhìn"></div></div>
+              <div>
+              <h2 class="section-title" style="margin-top:0">TẦM NHÌN</h2>
+              <p style="color:var(--muted);max-width:860px">SongLang hướng đến trở thành “người kể chuyện kỹ thuật số” — nơi mọi thương hiệu, doanh nghiệp hay cá nhân đều có thể thể hiện bản sắc riêng qua ngôn ngữ của công nghệ và mỹ thuật số.</p>
+              </div>
+            </div>
+
+            <div class="about-block">
+              <div class="photo-frame"><div class="photo-frame-inner"><img class="photo" src="w25.png" alt="Sứ mệnh"></div></div>
+              <div>
+              <h2 class="section-title" style="margin-top:0">SỨ MỆNH</h2>
+              <ul style="color:var(--muted);max-width:860px">
+                <li>Biến những dòng code khô khan thành tác phẩm nghệ thuật số.</li>
+                <li>Giúp doanh nghiệp xây dựng hình ảnh thương hiệu mạnh mẽ trên nền tảng Internet.</li>
+                <li>Tạo ra các giải pháp web hiệu quả, tối ưu và độc đáo.</li>
+            </ul>
+              </div>
+            </div>
+
+            <div class="about-block">
+              <div class="photo-frame"><div class="photo-frame-inner"><img class="photo" src="w24.png" alt="Lĩnh vực hoạt động"></div></div>
+              <div>
+              <h2 class="section-title" style="margin-top:0">LĨNH VỰC HOẠT ĐỘNG</h2>
+              <ul style="color:var(--muted);max-width:860px">
+                <li>Thiết kế & Phát triển Website chuyên nghiệp: từ web doanh nghiệp, thương mại điện tử, đến hệ thống quản lý nội bộ và cổng dịch vụ trực tuyến.</li>
+                <li>Giải pháp giao diện người dùng (UI/UX Design): tinh tế, hiện đại và theo chuẩn quốc tế.</li>
+                <li>Tư vấn chuyển đổi số: đồng hành cùng các doanh nghiệp trong hành trình “lên mây”.</li>
+                <li>Xây dựng hệ thống game web & ứng dụng di động theo yêu cầu đặc thù.</li>
+            </ul>
+              </div>
+            </div>
+
+            <div class="about-block">
+              <div class="photo-frame"><div class="photo-frame-inner"><img class="photo" src="w23.png" alt="Công nghệ chủ lực"></div></div>
+              <div>
+              <h2 class="section-title" style="margin-top:0">CÔNG NGHỆ CHỦ LỰC</h2>
+              <p style="color:var(--muted);max-width:860px">SongLang là đơn vị tiên phong ứng dụng các công nghệ mới như React, Next.js, Tailwind CSS, Node.js, Laravel, và AI-driven Web Systems. Hệ thống máy chủ của SongLang được đặt tại Singapore và Frankfurt, bảo đảm tốc độ truy cập ổn định và an toàn ở mọi nơi trên thế giới.</p>
+              </div>
+            </div>
+
+            <div class="about-block">
+              <div class="photo-frame"><div class="photo-frame-inner"><img class="photo" src="w22.png" alt="Đội ngũ"></div></div>
+              <div>
+              <h2 class="section-title" style="margin-top:0">ĐỘI NGŨ</h2>
+              <p style="color:var(--muted);max-width:860px">Đội ngũ của SongLang không chỉ là những coder, mà còn là những nghệ sĩ của thời đại số. Với trung bình 8 năm kinh nghiệm trong ngành, mỗi dự án đều được chăm chút như một bản nhạc — nơi code là giai điệu và thiết kế là ca từ.</p>
+              </div>
+            </div>
+
+            <div class="about-block">
+              <div class="photo-frame"><div class="photo-frame-inner"><img class="photo" src="w21.jpg" alt="Thành tựu"></div></div>
+              <div>
+              <h2 class="section-title" style="margin-top:0">THÀNH TỰU</h2>
+              <ul style="color:var(--muted);max-width:860px">
+                <li>Hơn 320+ dự án web được triển khai cho khách hàng tại Việt Nam, Nhật Bản, Mỹ và Singapore.</li>
+                <li>Là đối tác phát triển chính thức cho nhiều thương hiệu trong ngành game và giáo dục trực tuyến.</li>
+                <li>Được bình chọn là Top 10 Startup Công nghệ sáng tạo Việt Nam 2024 (theo TechVN Magazine).</li>
+            </ul>
+              </div>
+            </div>
+
+            <div class="about-block">
+              <div class="photo-frame"><div class="photo-frame-inner"><img class="photo" src="w20.png" alt="Văn hoá"></div></div>
+              <div>
+              <h2 class="section-title" style="margin-top:0">VĂN HÓA SONGLANG</h2>
+              <p style="color:var(--muted);max-width:860px">“Làm việc như lập trình viên – sống như nghệ sĩ.” SongLang đề cao tinh thần tự do sáng tạo, môi trường làm việc mở, không rào cản, nơi mọi ý tưởng điên rồ đều có thể trở thành hiện thực.</p>
+              </div>
+            </div>
+        </div>
+    </section>
+    </main>
+
+    <section class="footer-info">
+        <div class="container footer-cols">
+            <div>
+                <div class="footer-brand">
+                    <img src="logo.jpg" alt="Aurora Nails" class="footer-logo">
+                    <h3 class="footer-title">Aurora Nails</h3>
+                </div>
+                <p class="muted">Đẳng cấp vàng kim, trải nghiệm xứng tầm.</p>
+            </div>
+            <div>
+                <h4>Liên hệ</h4>
+                <p class="muted">1234 Sunset Blvd, Los Angeles, CA</p>
+                <p class="muted">Phone: (+1) 555-123-4567</p>
+                <p class="muted">Email: hello@auroranails.us</p>
+            </div>
+            <div>
+                <h4>Giờ mở cửa</h4>
+                <p class="muted">Mon–Fri: 10:00–20:00</p>
+                <p class="muted">Sat–Sun: 10:00–18:00</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="footer-bottom">© <span id="year"></span> Aurora Nails. Designed by SongLang.</div>
+    </footer>
+
+    <script>
+    const yearEl=document.getElementById('year'); if(yearEl) yearEl.textContent=String(new Date().getFullYear());
+    // Mobile menu toggle
+    const navToggle=document.querySelector('.nav-toggle');
+    const navMenu=document.getElementById('nav-menu');
+    navToggle?.addEventListener('click',()=>{
+      const expanded=navToggle.getAttribute('aria-expanded')==='true';
+      navToggle.setAttribute('aria-expanded',String(!expanded));
+      navMenu?.classList.toggle('open');
+    });
+    // Set active menu item based on current path
+    (function(){
+      const links=document.querySelectorAll('.nav-menu a');
+      const path=location.pathname.split('/').pop()||'index.html';
+      links.forEach(l=>{
+        const href=l.getAttribute('href');
+        if(href && !href.startsWith('#')){
+          const file=href.split('/').pop();
+          if(file===path) l.classList.add('active');
+        }
+      });
+    })();
+    </script>
+</body>
+</html>
+
+

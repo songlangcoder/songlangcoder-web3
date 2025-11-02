@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5, user-scalable=yes">
+    <title>Aurora Nails - Dịch vụ Nail cao cấp tại Mỹ</title>
+    <meta name="description" content="Salon nail cao cấp phong cách vàng kim & đen huyền bí. Dịch vụ người lớn: làm móng, làm tay, chăm sóc da, chăm sóc móng. Trẻ em: làm móng, dưỡng móng, dưỡng da mặt.">
+    <meta name="theme-color" content="#0b0b0e">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="apple-touch-icon" href="icon-192.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <style>
+/* Light theme */
+:root {
+  --bg: #ffffff;
+  --bg-elev: #fbfbfc;
+  --text: #171717;
+  --muted: #5b5b67;
+  --gold: #111111; /* repurposed as accent */
+  --gold-2: #000000;
+  --shadow: 0 10px 24px rgba(0,0,0,.08);
+  --radius: 14px;
+  --radius-sm: 10px;
+  --container: 1120px;
+}
+
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+ body { margin: 0; background: #ffffff url('anhnen.jpg') center / cover no-repeat; background-attachment: fixed; color: var(--text); font-family: Montserrat, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; line-height: 1.6; position: relative; animation: pageFade .6s ease both; padding-top: 64px; }
+@media (max-width: 680px) {
+  body { background-attachment: scroll; }
+}
+/* White overlay above background image for entire page */
+body::before { content: ""; position: fixed; inset: 0; background: #ffffff; opacity: 1; pointer-events: none; z-index: 0; }
+/* Ensure content is above the white overlay */
+.site-header, .hero, .section, .site-footer { position: relative; z-index: 1; }
+
+.container { width: min(var(--container), 92%); margin: 0 auto; }
+
+/* Header */
+.site-header { position: fixed; top: 0; left: 0; right: 0; z-index: 1000; background: rgba(255,255,255,.85); backdrop-filter: blur(8px); border-bottom: 1px solid #e8e8ef; }
+.header-inner { display: flex; align-items: center; justify-content: space-between; padding: 14px 0; }
+.brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text); }
+.brand-mark { display: none; }
+.brand-logo { height: 38px; width: auto; object-fit: contain; border-radius: 8px; border: 1px solid #e3e3ea; background: #fff; }
+.brand-name { font-family: "Playfair Display", serif; font-weight: 700; font-size: 20px; letter-spacing: .3px; }
+
+.nav-toggle { display: none; background: transparent; color: var(--text); border: 1px solid #e3e3ea; padding: 6px 10px; border-radius: 8px; }
+.nav-menu { list-style: none; margin: 0; padding: 0; display: flex; gap: 22px; align-items: center; }
+.nav-menu a { color: var(--text); text-decoration: none; font-weight: 600; opacity: .9; position: relative; padding-bottom: 10px; }
+.nav-menu a.active::after { content: ""; position: absolute; left: 0; right: 0; bottom: 2px; height: 3px; background: #111; border-radius: 2px; }
+.nav-menu a:hover { color: #111; }
+
+.btn { display: inline-block; padding: 10px 16px; border-radius: 999px; border: 1px solid #e3e3ea; text-decoration: none; color: var(--text); transition: transform .15s ease, background .2s ease, color .2s ease; }
+.btn:hover { transform: translateY(-1px); }
+.btn-gold { background: #111; color: #fff; border-color: #111; }
+.btn-gold:hover { background: #000; }
+.btn-outline { background: transparent; color: var(--text); }
+.btn-block { width: 100%; text-align: center; }
+
+/* Hero */
+.hero { position: relative; min-height: 72vh; display: grid; place-items: center; }
+.hero-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .85; pointer-events: none; }
+.hero-inner { position: relative; text-align: center; padding: 64px 0; }
+.hero h1 { font-family: "Playfair Display", serif; font-size: clamp(42px, 6vw, 68px); line-height: 1.1; margin: 0 0 12px; color: #111; }
+.glow { color: #111; text-shadow: none; }
+.hero p { color: var(--muted); margin: 0 auto 22px; max-width: 820px; }
+.hero-cta { display: flex; gap: 12px; justify-content: center; }
+.hero-gradient { display: none; }
+
+/* Sections */
+.section { padding: 64px 0; }
+.section-title { font-family: "Playfair Display", serif; font-size: 32px; margin: 0 0 24px; letter-spacing: .3px; }
+ /* Global reveal animation */
+ @keyframes pageFade { from { opacity: 0 } to { opacity: 1 } }
+ .reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s ease, transform .7s ease; }
+ .reveal.visible { opacity: 1; transform: translateY(0); }
+ @media (prefers-reduced-motion: reduce) {
+   body { animation: none; }
+   .reveal { opacity: 1; transform: none; transition: none; }
+ }
+/* About showcase image */
+.about-photo { width: 360px; max-width: 100%; height: auto; border-radius: 12px; border: 1px solid #e3e3ea; background: #fff; box-shadow: var(--shadow); margin: 8px 0 16px; }
+
+/* Cards */
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.card { background: #fff; border: 1px solid #ececf2; border-radius: var(--radius); padding: 18px; box-shadow: var(--shadow); }
+.card h3 { margin: 0 0 6px; }
+.card p { margin: 0; color: var(--muted); }
+.card-img { width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: 10px; margin-bottom: 10px; border: 1px solid rgba(212,175,55,.22); display: block; }
+
+/* Audience tabs */
+.tabs { display: inline-flex; gap: 8px; background: #f6f6f8; border: 1px solid #ececf2; padding: 6px; border-radius: 999px; }
+.tab { background: transparent; color: var(--text); border: none; padding: 8px 14px; border-radius: 999px; cursor: pointer; font-weight: 600; }
+.tab.active { background: #111; color: #fff; border: 1px solid #111; }
+.tab-panels { margin-top: 18px; }
+.tab-panel { display: none; }
+.tab-panel.active { display: block; }
+.grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+.service-item { background: var(--bg-elev); border: 1px solid #ececf2; border-radius: var(--radius); padding: 16px; }
+.service-item h3 { margin: 0 0 10px; color: #111; }
+.service-item ul { margin: 0; padding-left: 18px; color: var(--muted); }
+
+/* Pricing */
+.pricing .price-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.price-card { background: #fff; border: 1px solid #ececf2; border-radius: var(--radius); padding: 18px; text-align: center; box-shadow: var(--shadow); }
+.price { font-size: 28px; margin: 8px 0 6px; color: #111; font-weight: 700; }
+/* Pricing menu images */
+.menu-images { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 14px; }
+.menu-images img { width: 100%; display: block; border: 1px solid #ececf2; border-radius: 12px; box-shadow: var(--shadow); background: #fff; }
+
+/* Gallery */
+.gallery-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.tile { aspect-ratio: 4/3; border-radius: var(--radius-sm); overflow: hidden; border: 1px solid #ececf2; box-shadow: var(--shadow); background: #f7f7fb; }
+.gallery-img { width: 100%; height: 100%; object-fit: cover; display: block; filter: saturate(1.05) contrast(1.02); }
+
+/* Contact */
+.contact { position: relative; }
+.contact::before { content: ""; position: absolute; inset: 0; background: url('anhnen.jpg') center / cover fixed no-repeat; z-index: -2; }
+.contact::after { content: ""; position: absolute; inset: 0; background: rgba(255,255,255,.2); z-index: -1; }
+.contact > .container { position: relative; z-index: 1; }
+.contact .contact-grid { display: grid; grid-template-columns: 1.3fr 1fr 1.4fr; gap: 22px; align-items: start; }
+.contact-title { font-family: "Playfair Display", serif; font-size: 32px; margin: 0 0 12px; }
+.contact-logo { width: 120px; height: 120px; object-fit: cover; border-radius: 20px; box-shadow: var(--shadow); border: 1px solid #ececf2; display: block; margin-bottom: 10px; }
+.contact-row { margin: 6px 0; color: var(--muted); }
+.socials { display: flex; gap: 10px; margin-top: 10px; }
+.social { width: 36px; height: 36px; display: grid; place-items: center; border-radius: 50%; border: 1px solid #ececf2; color: #111; text-decoration: none; background: #fff; }
+.social:hover { background: #111; color: #fff; }
+.hours { margin: 0; padding-left: 18px; color: var(--muted); }
+.contact-map iframe { width: 100%; height: 260px; border: 1px solid #ececf2; border-radius: 12px; box-shadow: var(--shadow); }
+
+/* Booking */
+.booking-form { display: grid; gap: 14px; background: rgba(255,255,255,.02); border: 1px solid rgba(212,175,55,.18); padding: 16px; border-radius: var(--radius); box-shadow: var(--shadow); }
+.form-row { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+label { display: grid; gap: 6px; font-size: 14px; color: var(--muted); }
+input, select, textarea { background: var(--bg-elev); color: var(--text); border: 1px solid #e3e3ea; border-radius: 10px; padding: 10px 12px; font-family: inherit; font-size: 14px; }
+input:focus, select:focus, textarea:focus { outline: none; border-color: #111; box-shadow: 0 0 0 3px rgba(0,0,0,.12); }
+.form-msg { margin: 6px 0 0; min-height: 20px; font-size: 14px; }
+
+/* Footer */
+.site-footer { margin-top: 56px; border-top: 1px solid #e8e8ef; background: transparent; color: var(--text); }
+.footer-inner { display: flex; align-items: flex-start; justify-content: space-between; gap: 24px; padding: 24px 0; }
+.brand--footer .brand-mark { width: 34px; height: 34px; background: #f3f3f5; border: 1px solid #e8e8ef; }
+.footer-grid { display: grid; grid-template-columns: repeat(2, minmax(200px, 1fr)); gap: 12px; }
+.site-footer h4 { margin: 0 0 8px; color: var(--text); }
+.footer-bottom { text-align: center; color: var(--muted); border-top: 1px solid #e8e8ef; padding: 12px 0; font-size: 14px; }
+/* Footer info block */
+.footer-info{border-top:1px solid #e8e8ef;border-bottom:1px solid #e8e8ef;background:transparent}
+.footer-cols{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:32px;align-items:start;padding:24px 0}
+.footer-brand{display:flex;align-items:center;gap:12px}
+.footer-logo{width:44px;height:44px;border-radius:8px;border:1px solid #e3e3ea;object-fit:cover;background:#fff}
+.footer-title{font-family:"Playfair Display",serif;font-weight:700;margin:0}
+.muted{color:var(--muted)}
+
+/* Responsive - Mobile optimized */
+@media (max-width: 900px) {
+  body { padding-top: 60px; }
+  .site-header { padding: 8px 0; }
+  .brand-name { font-size: 18px; }
+  .hero { min-height: 60vh; }
+  .hero-inner { padding: 48px 0; }
+  .section { padding: 48px 0; }
+  .section-title { font-size: clamp(24px, 5vw, 32px); }
+  .cards { grid-template-columns: 1fr 1fr; gap: 14px; }
+  .pricing .price-grid { grid-template-columns: 1fr 1fr; gap: 14px; }
+  .gallery-grid { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .grid { grid-template-columns: 1fr 1fr; gap: 14px; }
+  .contact .contact-grid { grid-template-columns: 1fr 1fr; gap: 18px; }
+  .footer-cols { grid-template-columns: 1fr 1fr; gap: 24px; }
+  .hero-cta { flex-wrap: wrap; gap: 10px; }
+  .btn { padding: 12px 20px; font-size: 15px; min-height: 44px; }
+}
+@media (max-width: 680px) {
+  body { padding-top: 56px; }
+  .site-header { padding: 6px 0; }
+  .header-inner { padding: 8px 0; }
+  .brand-logo { height: 32px; }
+  .brand-name { font-size: 16px; }
+  .nav-toggle { display: inline-block; padding: 8px 12px; min-width: 44px; min-height: 44px; }
+  .nav-menu { position: fixed; right: 4%; top: 56px; background: rgba(255,255,255,.99); border: 1px solid #e8e8ef; border-radius: 12px; padding: 12px; display: none; flex-direction: column; gap: 6px; width: min(280px, 92vw); box-shadow: 0 8px 24px rgba(0,0,0,.15); }
+  .nav-menu.open { display: flex; }
+  .nav-menu a { padding: 12px 16px; min-height: 44px; display: flex; align-items: center; }
+  .cards { grid-template-columns: 1fr 1fr; gap: 12px; }
+  .card { padding: 14px; }
+  .pricing .price-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
+  .price-card { padding: 14px; }
+  .gallery-grid { grid-template-columns: 1fr 1fr; gap: 8px; }
+  .form-row { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .grid { grid-template-columns: 1fr 1fr; gap: 12px; }
+  .contact .contact-grid { grid-template-columns: 1fr; gap: 16px; }
+  .contact-map iframe { height: 200px; }
+  .footer-cols { grid-template-columns: 1fr 1fr; gap: 20px; }
+  .footer-inner { flex-direction: column; gap: 20px; }
+  .hero { min-height: 55vh; }
+  .hero h1 { font-size: clamp(28px, 7vw, 42px); }
+  .menu-images { grid-template-columns: 1fr; gap: 10px; }
+  .about-photo { width: 100%; max-width: 100%; }
+}
+@media (max-width: 480px) {
+  .cards, .pricing .price-grid, .gallery-grid, .grid { grid-template-columns: 1fr; }
+  .form-row { grid-template-columns: 1fr; }
+  .footer-cols { grid-template-columns: 1fr; }
+}
+    </style>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="#hero" class="brand" aria-label="Aurora Nails">
+                <img class="brand-logo" src="logo.jpg" alt="Aurora Nails">
+                <span class="brand-name">Aurora Nails</span>
+            </a>
+            <nav class="nav" aria-label="Main">
+                <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu">☰</button>
+                <ul id="nav-menu" class="nav-menu">
+                    <li><a href="#hero">Trang chủ</a></li>
+                    <li><a href="about.html">Giới thiệu về chúng tôi</a></li>
+                    <li><a href="services.html">Dịch vụ</a></li>
+                    <li><a href="gallery.html">Phòng trưng bày</a></li>
+                    <li><a href="#blog">Blog</a></li>
+                    <li><a href="#lien-he">Liên hệ với chúng tôi</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="hero" class="hero">
+        <img class="hero-img" src="anhdautrang.jpg" alt="" aria-hidden="true">
+        <div class="container hero-inner reveal">
+            <h1><span class="glow">Nail cao cấp</span> tại Mỹ</h1>
+            <p>Phong cách vàng kim & đen huyền bí. Tôn vinh vẻ đẹp độc bản của bạn.</p>
+            <div class="hero-cta">
+                <a href="#dat-lich" class="btn btn-gold">Đặt lịch ngay</a>
+                <a href="#dich-vu" class="btn btn-outline">Khám phá dịch vụ</a>
+            </div>
+        </div>
+        <div class="hero-gradient" aria-hidden="true"></div>
+    </section>
+
+    <section id="gioi-thieu" class="section about">
+        <div class="container reveal">
+            <h2 class="section-title">Giới thiệu về chúng tôi</h2>
+            <img src="w27.png" alt="Ảnh trưng bày" class="about-photo">
+            <p style="color: var(--muted); max-width: 840px">
+                Aurora Nails mang đến trải nghiệm làm đẹp thư giãn và tinh tế với đội ngũ kỹ thuật viên
+                tận tâm. Chúng tôi chú trọng vệ sinh, chất lượng sản phẩm và dịch vụ thân thiện, đảm bảo
+                bạn luôn rạng rỡ và tự tin sau mỗi lần ghé thăm.
+            </p>
+        </div>
+    </section>
+
+    <section id="dich-vu" class="section services">
+        <div class="container reveal">
+            <h2 class="section-title">Dịch vụ nổi bật</h2>
+            <div class="cards">
+                <article class="card">
+                    <img class="card-img" src="w21.jpg" alt="Làm móng chuyên sâu">
+                    <h3>Làm móng chuyên sâu</h3>
+                    <p>Thiết kế theo yêu cầu, bền đẹp, chuẩn salon cao cấp.</p>
+                </article>
+                <article class="card">
+                    <img class="card-img" src="w24.png" alt="Chăm sóc tay & da">
+                    <h3>Chăm sóc tay & da</h3>
+                    <p>Massage, tẩy tế bào chết, dưỡng ẩm, phục hồi glow tự nhiên.</p>
+                </article>
+                <article class="card">
+                    <img class="card-img" src="w25.png" alt="Combo thư giãn">
+                    <h3>Combo thư giãn</h3>
+                    <p>Lịch trình 60–90 phút cân bằng tinh thần và cơ thể.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="doi-tuong" class="section audience">
+        <div class="container reveal">
+            <h2 class="section-title">Dịch vụ theo đối tượng</h2>
+            <div class="tabs" role="tablist" aria-label="Chọn đối tượng">
+                <button class="tab active" role="tab" aria-selected="true" aria-controls="tab-adults" id="tab-adults-btn">Người lớn</button>
+                <button class="tab" role="tab" aria-selected="false" aria-controls="tab-kids" id="tab-kids-btn">Trẻ em</button>
+            </div>
+            <div class="tab-panels">
+                <div id="tab-adults" class="tab-panel active" role="tabpanel" aria-labelledby="tab-adults-btn">
+                    <div class="grid">
+                        <div class="service-item">
+                            <h3>Làm móng</h3>
+                            <ul>
+                                <li>Manicure/ Pedicure cao cấp</li>
+                                <li>Gel/ Acrylic/ Dip Powder</li>
+                                <li>Thiết kế Nail Art theo yêu cầu</li>
+                            </ul>
+                        </div>
+                        <div class="service-item">
+                            <h3>Làm tay</h3>
+                            <ul>
+                                <li>Chăm sóc da tay chuyên sâu</li>
+                                <li>Massage thư giãn & dưỡng ẩm</li>
+                                <li>Liệu trình phục hồi da</li>
+                            </ul>
+                        </div>
+                        <div class="service-item">
+                            <h3>Chăm sóc da</h3>
+                            <ul>
+                                <li>Facial làm sạch & cấp ẩm</li>
+                                <li>Điều trị da cơ bản</li>
+                                <li>Thư giãn với tinh dầu</li>
+                            </ul>
+                        </div>
+                        <div class="service-item">
+                            <h3>Chăm sóc móng</h3>
+                            <ul>
+                                <li>Cắt da, tạo form, đánh bóng</li>
+                                <li>Dưỡng móng chắc khỏe</li>
+                                <li>Phục hồi móng hư tổn</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div id="tab-kids" class="tab-panel" role="tabpanel" aria-labelledby="tab-kids-btn">
+                    <div class="grid">
+                        <div class="service-item">
+                            <h3>Làm móng (Trẻ em)</h3>
+                            <ul>
+                                <li>Sơn móng an toàn, không độc hại</li>
+                                <li>Họa tiết đáng yêu, năng động</li>
+                            </ul>
+                        </div>
+                        <div class="service-item">
+                            <h3>Dưỡng móng</h3>
+                            <ul>
+                                <li>Làm sạch nhẹ nhàng</li>
+                                <li>Dưỡng chất phù hợp trẻ nhỏ</li>
+                            </ul>
+                        </div>
+                        <div class="service-item">
+                            <h3>Dưỡng da mặt</h3>
+                            <ul>
+                                <li>Làm sạch dịu nhẹ</li>
+                                <li>Đắp mặt nạ thiên nhiên</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="bang-gia" class="section pricing">
+        <div class="container reveal">
+            <h2 class="section-title">Bảng giá tham khảo</h2>
+            <div class="price-grid">
+                <div class="price-card">
+                    <h3>Manicure Gel</h3>
+                    <p class="price">$45</p>
+                    <p>Vệ sinh, tạo form, sơn gel cao cấp.</p>
+                </div>
+                <div class="price-card">
+                    <h3>Pedicure Deluxe</h3>
+                    <p class="price">$65</p>
+                    <p>Ngâm muối khoáng, tẩy da chết, massage.</p>
+                </div>
+                <div class="price-card">
+                    <h3>Facial Glow</h3>
+                    <p class="price">$80</p>
+                    <p>Làm sạch sâu, cấp ẩm, massage thư giãn.</p>
+                </div>
+                <div class="price-card">
+                    <h3>Kids Polish</h3>
+                    <p class="price">$20</p>
+                    <p>Sơn móng an toàn cho trẻ, họa tiết xinh xắn.</p>
+                </div>
+            </div>
+            <div class="menu-images reveal">
+                <img src="menu.png" alt="Menu dịch vụ 1">
+                <img src="menu2.png" alt="Menu dịch vụ 2">
+            </div>
+        </div>
+    </section>
+
+    <section id="blog" class="section blog">
+        <div class="container reveal">
+            <h2 class="section-title">Blog</h2>
+            <div class="cards">
+                <article class="card">
+                    <h3>Bí quyết chăm sóc móng tại nhà</h3>
+                    <p>Những thói quen nhỏ giúp móng khỏe và luôn bóng đẹp.</p>
+                </article>
+                <article class="card">
+                    <h3>Xu hướng nail 2025</h3>
+                    <p>Màu sắc và phong cách nổi bật dành cho mùa mới.</p>
+                </article>
+                <article class="card">
+                    <h3>Chọn dịch vụ phù hợp</h3>
+                    <p>Gợi ý chọn manicure/pedicure, gel, hoặc chăm sóc da.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="thu-vien" class="section gallery">
+        <div class="container reveal">
+            <h2 class="section-title">Thư viện thiết kế</h2>
+            <div id="gallery" class="gallery-grid"></div>
+        </div>
+    </section>
+
+    <section id="lien-he" class="section contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-brand">
+                    <img class="contact-logo" src="w21.jpg" alt="Aurora Nails logo">
+                    <h2 class="contact-title">Liên hệ</h2>
+                    <p class="contact-row">☎ (813) 999-9888</p>
+                    <p class="contact-row">📍 4202 E Busch Blvd #10, Tampa 33617</p>
+                    <div class="socials">
+                        <a href="#" aria-label="Facebook" class="social">
+                            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M13 3h4a1 1 0 0 1 1 1v3h-3c-.55 0-1 .45-1 1v3h4l-1 4h-3v9h-4v-9H7v-4h3V8.5A5.5 5.5 0 0 1 15.5 3H17"/></svg>
+                        </a>
+                        <a href="#" aria-label="Instagram" class="social">
+                            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 .002 6.002A3 3 0 0 0 12 9zm5.5-2a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/></svg>
+                        </a>
+                        <a href="#" aria-label="Tiktok" class="social">
+                            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M15 3c1.2 1.8 3 3 5 3v3c-1.9 0-3.7-.6-5-1.7v7.2c0 3.3-2.7 6-6 6S3 17.8 3 14.5 5.7 8.5 9 8.5c.3 0 .7 0 1 .1v3c-.3-.1-.6-.1-1-.1-1.6 0-3 1.3-3 3s1.4 3 3 3 3-1.3 3-3V3h3z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-hours">
+                    <h2 class="contact-title">Giờ làm việc</h2>
+                    <ul class="hours">
+                        <li>Thứ Hai - Thứ Bảy: 09:30 AM – 07:00 PM</li>
+                        <li>Chủ Nhật: 10:00 AM – 04:00 PM</li>
+                    </ul>
+                </div>
+                <div class="contact-map">
+                    <iframe title="Bản đồ" src="https://www.google.com/maps?q=4202%20E%20Busch%20Blvd%20%2310,%20Tampa%2033617&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="dat-lich" class="section booking">
+        <div class="container">
+            <h2 class="section-title">Đặt lịch</h2>
+            <form class="booking-form" novalidate>
+                <div class="form-row">
+                    <label>Họ và tên
+                        <input type="text" name="name" placeholder="Nguyễn Văn A" required>
+                    </label>
+                    <label>Điện thoại
+                        <input type="tel" name="phone" placeholder="(+1) 555-123-4567" required>
+                    </label>
+                </div>
+                <div class="form-row">
+                    <label>Email
+                        <input type="email" name="email" placeholder="you@example.com">
+                    </label>
+                    <label>Đối tượng
+                        <select name="audience" required>
+                            <option value="adult">Người lớn</option>
+                            <option value="kid">Trẻ em</option>
+                        </select>
+                    </label>
+                </div>
+                <div class="form-row">
+                    <label>Dịch vụ
+                        <select name="service" required>
+                            <optgroup label="Người lớn">
+                                <option value="adult_nails">Làm móng</option>
+                                <option value="adult_hands">Làm tay</option>
+                                <option value="adult_skin">Chăm sóc da</option>
+                                <option value="adult_care">Chăm sóc móng</option>
+                            </optgroup>
+                            <optgroup label="Trẻ em">
+                                <option value="kid_nails">Làm móng</option>
+                                <option value="kid_care">Dưỡng móng</option>
+                                <option value="kid_facial">Dưỡng da mặt</option>
+                            </optgroup>
+                        </select>
+                    </label>
+                    <label>Ngày giờ
+                        <input type="datetime-local" name="datetime" required>
+                    </label>
+                </div>
+                <label>Ghi chú
+                    <textarea name="note" rows="3" placeholder="Yêu cầu thêm (nếu có)"></textarea>
+                </label>
+                <button type="submit" class="btn btn-gold btn-block">Xác nhận đặt lịch</button>
+                <p class="form-msg" role="status" aria-live="polite"></p>
+            </form>
+        </div>
+    </section>
+
+    <section class="footer-info">
+        <div class="container footer-cols">
+            <div>
+                <div class="footer-brand">
+                    <img src="logo.jpg" alt="Aurora Nails" class="footer-logo">
+                    <h3 class="footer-title">Aurora Nails</h3>
+                </div>
+                <p class="muted">Đẳng cấp vàng kim, trải nghiệm xứng tầm.</p>
+            </div>
+            <div>
+                <h4>Liên hệ</h4>
+                <p class="muted">1234 Sunset Blvd, Los Angeles, CA</p>
+                <p class="muted">Phone: (+1) 555-123-4567</p>
+                <p class="muted">Email: hello@auroranails.us</p>
+            </div>
+            <div>
+                <h4>Giờ mở cửa</h4>
+                <p class="muted">Mon–Fri: 10:00–20:00</p>
+                <p class="muted">Sat–Sun: 10:00–18:00</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+         <div class="container footer-inner reveal">
+            <div>
+                <div class="brand brand--footer">
+                    <img class="brand-logo" src="logo.jpg" alt="Aurora Nails">
+                    <span class="brand-name">Aurora Nails</span>
+                </div>
+                <p>Đẳng cấp vàng kim, trải nghiệm xứng tầm.</p>
+            </div>
+            <div class="footer-grid">
+                <div>
+                    <h4>Liên hệ</h4>
+                    <p>1234 Sunset Blvd, Los Angeles, CA</p>
+                    <p>Phone: (+1) 555-123-4567</p>
+                    <p>Email: hello@auroranails.us</p>
+                </div>
+                <div>
+                    <h4>Giờ mở cửa</h4>
+                    <p>Mon–Fri: 10:00–20:00</p>
+                    <p>Sat–Sun: 10:00–18:00</p>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">© <span id="year"></span> Aurora Nails. Designed by SongLang.</div>
+    </footer>
+
+    <script>
+// Navigation toggle
+const navToggle = document.querySelector('.nav-toggle');
+const navMenu = document.getElementById('nav-menu');
+if (navToggle && navMenu) {
+  navToggle.addEventListener('click', () => {
+    const expanded = navToggle.getAttribute('aria-expanded') === 'true';
+    navToggle.setAttribute('aria-expanded', String(!expanded));
+    navMenu.classList.toggle('open');
+  });
+}
+
+// Smooth anchor scroll
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', (e) => {
+    const id = a.getAttribute('href').slice(1);
+    const el = document.getElementById(id);
+    if (el) {
+      e.preventDefault();
+      el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      navMenu?.classList.remove('open');
+      navToggle?.setAttribute('aria-expanded', 'false');
+    }
+  });
+});
+
+// Tabs: Adults vs Kids
+const tabAdultsBtn = document.getElementById('tab-adults-btn');
+const tabKidsBtn = document.getElementById('tab-kids-btn');
+const tabAdults = document.getElementById('tab-adults');
+const tabKids = document.getElementById('tab-kids');
+
+function setActiveTab(type) {
+  const isAdults = type === 'adults';
+  tabAdultsBtn?.classList.toggle('active', isAdults);
+  tabKidsBtn?.classList.toggle('active', !isAdults);
+  tabAdults?.classList.toggle('active', isAdults);
+  tabKids?.classList.toggle('active', !isAdults);
+  tabAdultsBtn?.setAttribute('aria-selected', String(isAdults));
+  tabKidsBtn?.setAttribute('aria-selected', String(!isAdults));
+}
+
+tabAdultsBtn?.addEventListener('click', () => setActiveTab('adults'));
+tabKidsBtn?.addEventListener('click', () => setActiveTab('kids'));
+
+// Gallery render (edit paths below to update images)
+const GALLERY_IMAGES = [
+  'w1.png',
+  'w2.png',
+  'w3.png',
+  'w4.png',
+  'w5.png',
+  'w6.png'
+];
+const galleryEl = document.getElementById('gallery');
+if (galleryEl) {
+  galleryEl.innerHTML = GALLERY_IMAGES.map((src, i) => (
+    `<figure class="tile"><img class="gallery-img" src="${src}" alt="Mẫu nail ${i+1}" loading="lazy"></figure>`
+  )).join('');
+}
+
+// Booking form handling
+const bookingForm = document.querySelector('.booking-form');
+const formMsg = document.querySelector('.form-msg');
+bookingForm?.addEventListener('submit', (e) => {
+  e.preventDefault();
+  const data = new FormData(bookingForm);
+  const name = String(data.get('name') || '').trim();
+  const phone = String(data.get('phone') || '').trim();
+  const audience = data.get('audience');
+  const service = data.get('service');
+  const datetime = data.get('datetime');
+  if (!name || !phone || !audience || !service || !datetime) {
+    if (formMsg) formMsg.textContent = 'Vui lòng điền đủ các trường bắt buộc.';
+    if (formMsg) formMsg.style.color = '#ffb3b3';
+    return;
+  }
+  if (formMsg) formMsg.textContent = 'Đặt lịch thành công! Chúng tôi sẽ liên hệ xác nhận.';
+  if (formMsg) formMsg.style.color = '#d4af37';
+  bookingForm.reset();
+});
+
+// Footer year & PWA registration
+const yearEl = document.getElementById('year');
+if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+
+// Register service worker
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('./sw.js').catch(() => {});
+  });
+}
+
+// Reveal on scroll for a pleasant page-wide animation
+const toReveal = document.querySelectorAll('.reveal, .card, .price-card, .service-item, .tile, .contact-grid > *');
+const io = new IntersectionObserver((entries) => {
+  entries.forEach((entry) => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      io.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12 });
+toReveal.forEach(el => io.observe(el));
+
+// Active underline for nav links while viewing section
+const navLinks = document.querySelectorAll('.nav-menu a[href^="#"]');
+function setActiveLinkByHash(hash){
+  navLinks.forEach(l => l.classList.toggle('active', l.getAttribute('href') === hash));
+}
+navLinks.forEach(link => {
+  link.addEventListener('click', () => setActiveLinkByHash(link.getAttribute('href')));
+});
+// Observe sections corresponding to hash links
+const sections = Array.from(navLinks).map(l => document.querySelector(l.getAttribute('href'))).filter(Boolean);
+const ioNav = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) setActiveLinkByHash('#'+e.target.id); });
+}, {threshold: 0.55});
+sections.forEach(sec => ioNav.observe(sec));
+    </script>
+</body>
+</html>
+
+
